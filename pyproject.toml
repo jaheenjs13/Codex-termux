@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-termux"
+version = "0.1.0"
+description = "Codex-like OpenRouter CLI for Termux"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  {name = "Codex Workspace"},
+]
+dependencies = []
+
+[project.scripts]
+codex-termux = "codex_termux.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

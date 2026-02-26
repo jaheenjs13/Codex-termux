@@ -1,0 +1,2 @@
+[console_scripts]
+codex-termux = codex_termux.cli:main
